@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>고트보카(GoatVoca) 계정 및 데이터 삭제 안내</title>
+<style>
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --ink: #1b1f24;
+  --sub: #5b6470;
+  --line: #e3e7ec;
+  --accent: #6c4cf1;
+  --accent-soft: #f1edff;
+  --th: #f3f5f8;
+  --code: #f1f3f6;
+  --warn-bg: #fff8e6;
+  --warn-line: #f0c36d;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12141a;
+    --card: #1a1d25;
+    --ink: #eceff4;
+    --sub: #a6afbd;
+    --line: #2c3240;
+    --accent: #a796ff;
+    --accent-soft: #262248;
+    --th: #202533;
+    --code: #232836;
+    --warn-bg: #2a2414;
+    --warn-line: #8f6f2a;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-head {
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+}
+.site-head-in {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+.brand {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  font-size: 17px;
+}
+.brand small { font-weight: 600; color: var(--sub); margin-left: 4px; }
+.site-nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px; }
+.site-nav a {
+  font-size: 13.5px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: var(--sub);
+}
+.site-nav a.on { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+main {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 22px 16px 56px;
+}
+article {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 28px 30px 34px;
+}
+h1 {
+  font-size: 26px;
+  line-height: 1.32;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+}
+h2 {
+  font-size: 20px;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  margin: 34px 0 12px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+h3 {
+  font-size: 17px;
+  margin: 24px 0 8px;
+  letter-spacing: -0.01em;
+}
+p { margin: 10px 0; }
+blockquote {
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-line);
+  border-radius: 12px;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+blockquote p { margin: 4px 0; }
+ul, ol { margin: 8px 0 12px; padding-left: 22px; }
+li { margin: 5px 0; }
+li > ul, li > ol { margin: 4px 0 6px; }
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 12px 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 520px;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+th, td {
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  padding: 9px 11px;
+  text-align: left;
+  vertical-align: top;
+}
+th:last-child, td:last-child { border-right: 0; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--th); font-weight: 700; white-space: nowrap; }
+code {
+  background: var(--code);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: 0.92em;
+  font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+hr { border: 0; border-top: 1px solid var(--line); margin: 26px 0; }
+.site-foot {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  color: var(--sub);
+  font-size: 13px;
+}
+.site-foot a { color: var(--sub); text-decoration: underline; }
+@media (max-width: 600px) {
+  body { font-size: 15px; line-height: 1.68; }
+  .site-head-in { padding: 12px 14px; }
+  .site-nav { margin-left: 0; width: 100%; }
+  .site-nav a { padding: 5px 9px; font-size: 13px; }
+  main { padding: 14px 10px 40px; }
+  article { border-radius: 14px; padding: 20px 16px 26px; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 18px; margin-top: 28px; }
+  h3 { font-size: 16px; }
+  th { white-space: normal; }
+  blockquote { padding: 10px 12px; font-size: 14px; }
+}
+@media print {
+  body { background: #fff; }
+  .site-head, .site-foot { display: none; }
+  article { border: 0; padding: 0; }
+}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="site-head-in">
+    <a class="brand" href="./privacy-policy.html">🐐 고트보카 <small>GoatVoca</small></a>
+    <nav class="site-nav" aria-label="법률 문서">
+      <a href="./privacy-policy.html">개인정보처리방침</a>
+      <a href="./terms-of-service.html">이용약관</a>
+      <a href="./account-deletion.html" class="on" aria-current="page">계정 삭제 안내</a>
+    </nav>
+  </div>
+</header>
+<main>
+<article>
+<h1>고트보카(GoatVoca) 계정 및 데이터 삭제 안내</h1>
+<blockquote><p><strong>문서 상태:</strong> 0단계 초안 v1.0 · 게시 전 <code>[ ]</code> 칸을 실제 사업자 정보로 채우고 <code>[시행일]</code>을 정한 뒤 게시합니다. <strong>이 페이지의 용도:</strong> App Store 심사 지침 5.1.1(v)(앱 내 계정 삭제)와 Google Play 데이터 삭제 요건(앱 밖 웹 삭제 요청 창구)을 함께 안내합니다. 앱 설정 화면의 <code>계정 삭제</code> 안내와 같은 내용입니다.</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>운영자</td><td>[상호/사업자명]</td></tr><tr><td>문의 이메일</td><td>[문의 이메일]</td></tr><tr><td>게시일</td><td>[시행일]</td></tr><tr><td>웹 주소</td><td>https://[도메인]/account-deletion.html</td></tr></tbody></table></div>
+<p>고트보카(GoatVoca)를 이용해 주셔서 감사합니다. 계정을 삭제하면 회사 서버에 저장된 계정 정보와 학습 데이터가 삭제되며, 삭제한 뒤에는 <strong>복구할 수 없습니다.</strong> 아래 내용을 확인하신 뒤 진행해 주세요.</p>
+<h2>1. 계정 삭제 방법</h2>
+<h3>방법 A. 앱 안에서 삭제하기 (가장 빠름 · 권장)</h3>
+<ol><li>고트보카 앱에 <strong>로그인</strong>한 상태에서 오른쪽 위 <code>≡</code> 를 눌러 설정을 엽니다.</li><li><code>계정</code> &gt; <strong>계정 삭제</strong> 를 누릅니다.</li><li>삭제되는 데이터 범위와 구독 안내를 확인한 뒤 <strong>계정 삭제</strong> 를 한 번 더 누릅니다.</li><li>삭제가 완료되면 앱이 안내하며, 서버 계정과 <strong>그 기기에 저장된 학습 데이터</strong>가 함께 삭제됩니다.</li></ol>
+<h3>방법 B. 웹에서 삭제 요청하기 (앱을 이미 지웠거나 앱에 들어갈 수 없을 때)</h3>
+<ol><li><code>[문의 이메일]</code> 로 제목을 <strong>"계정 삭제 요청"</strong> 으로 하여 이메일을 보냅니다.</li><li>아래 내용을 적어 주세요.<ul><li>가입에 사용한 이메일 주소 (Apple 로그인에서 '이메일 가리기'를 선택한 경우에는 안내받은 가상 이메일)</li><li>로그인 방식 (Apple / Google / 카카오)</li><li>마지막으로 앱을 사용한 시기와 기기 (예: iPhone, 2026년 12월)</li></ul></li><li>본인 확인이 필요한 경우 회사가 추가 확인을 요청할 수 있으며, 확인이 끝나면 서버의 계정과 학습 데이터를 삭제하고 처리 결과를 이메일로 회신합니다.</li></ol>
+<blockquote><p><strong>게스트로 이용한 경우:</strong> 로그인하지 않은 게스트는 계정이 없습니다. 앱을 삭제하거나 앱 안의 기록 초기화 기능으로 기기에 저장된 학습 데이터를 지울 수 있습니다.</p></blockquote>
+<h2>2. 삭제되는 데이터</h2>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>내용</th><th>처리</th></tr></thead><tbody><tr><td>계정 정보</td><td>이메일 주소, 로그인 식별자(Apple·Google·카카오 계정 ID), 호칭(닉네임), 온보딩 선택값(학습 목적/연령대, 고티 말투 취향)</td><td>삭제</td></tr><tr><td>학습 데이터(서버)</td><td>단어장(덱)·단어·뜻·품사·발음기호·어근·PLUS·교재 예문, 6가지 테스트 상태·복습 일정(1·3·7·14·30일)·마스터(영구 졸업) 여부, 모름/애매/완벽 평가 기록, 연속 학습일·콤보, 60초 스피드 복습 기록, 날짜별 기록·메모, 앱 설정값</td><td>삭제</td></tr><tr><td>스캔 사용량</td><td>일·월 촬영 처리 장수, 사진 해시(같은 사진 중복 처리 방지용 기록), 처리 결과</td><td>삭제</td></tr><tr><td>구독 연결 정보</td><td>요금제, 만료일, 갱신 여부, 구매·복원 검증 식별 정보</td><td>삭제 (아래 4번 구독 안내 참고)</td></tr><tr><td>기기의 학습 데이터</td><td>앱 내 로컬 저장소의 학습 데이터와 설정</td><td>앱 내에서 삭제하면 함께 삭제</td></tr><tr><td>이용자가 내보낸 백업 파일</td><td><code>≡ 설정 &gt; 학습 기록 백업(JSON)</code>으로 직접 저장한 파일</td><td><strong>삭제되지 않음</strong> (이용자가 보관하는 파일)</td></tr></tbody></table></div>
+<h2>3. 삭제되지 않거나 일정 기간 보존되는 정보</h2>
+<div class="table-wrap"><table><thead><tr><th>구분</th><th>내용</th><th>보존 기간</th></tr></thead><tbody><tr><td>결제·계약 기록</td><td>「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 보존해야 하는 계약·청약철회·대금결제·공급 기록, 소비자 불만·분쟁 처리 기록, 표시·광고 기록 (다른 정보와 분리 저장)</td><td>계약·결제 5년, 분쟁 처리 3년, 표시·광고 6개월</td></tr><tr><td>스토어 결제 기록</td><td>Apple·Google이 각 스토어에서 보관하는 영수증·결제 기록. 회사가 직접 삭제할 수 없으며, 각 스토어 계정에서 확인·요청해야 합니다</td><td>각 스토어 정책에 따름</td></tr><tr><td>공용 단어 캐시</td><td>특정 개인과 연결되지 않는 사전적 사실(단어·품사·발음기호·뜻·어근·유의어·반의어)만 담긴 익명 캐시. 교재 원문 예문·이용자 학습 기록은 포함되지 않음</td><td>삭제 대상 아님 (개인정보 아님)</td></tr><tr><td>삭제 처리 이력</td><td>요청 일시·처리 일시·요청 경로만 기록 (이메일 등 개인정보는 남기지 않음)</td><td>처리 이력 관리 목적</td></tr><tr><td>백업본</td><td>데이터베이스 백업본에 남은 사본</td><td>백업 보유 주기에 따라 <strong>최대 30일 이내</strong> 순차 삭제</td></tr></tbody></table></div>
+<h2>4. 구독(정기 결제) 이용 중인 경우 — 꼭 확인하세요</h2>
+<ul><li><strong>계정 삭제는 구독 해지가 아닙니다.</strong> 계정을 삭제해도 App Store 또는 Google Play의 구독을 해지하지 않으면 정기 결제가 계속될 수 있습니다.</li><li>계정을 삭제하기 전에 스토어에서 구독을 해지해 주세요.<ul><li>iOS: 설정 &gt; Apple 계정 &gt; 구독 &gt; 고트보카 &gt; 구독 취소</li><li>Android: Google Play &gt; 결제 및 정기 결제 &gt; 구독 &gt; 고트보카 &gt; 구독 해지</li></ul></li><li>이미 결제한 기간의 환불은 스토어 사업자(Apple·Google)의 환불 정책에 따라 스토어에 직접 요청합니다.</li></ul>
+<h2>5. 삭제 전에 확인해 주세요</h2>
+<ol><li><strong>백업(권장):</strong> 계정을 삭제하면 학습 기록은 복구할 수 없습니다. 필요하면 삭제 전에 앱 <code>≡ 설정 &gt; 📤 학습 기록 백업 (JSON)</code>으로 기록을 파일로 내보내 보관하세요. (기기 백업·불러오기는 전 요금제 무료입니다.)</li><li><strong>로그인 상태 확인:</strong> 앱 내 삭제는 로그인된 계정에만 적용됩니다. 다른 기기에서도 같은 계정으로 로그인해 사용 중이었다면, 그 기기의 데이터는 앱을 열어 동기화될 때 삭제가 반영됩니다.</li><li><strong>삭제 후에는 같은 Apple·Google·카카오 계정으로 다시 가입해도 이전 학습 기록은 돌아오지 않습니다.</strong> (이용자가 직접 백업한 JSON 파일을 불러오면 복원할 수 있습니다.)</li></ol>
+<h2>6. 처리 기한</h2>
+<div class="table-wrap"><table><thead><tr><th>요청 경로</th><th>처리 기한</th></tr></thead><tbody><tr><td>앱 내 계정 삭제</td><td>누르는 즉시 서버 삭제를 시작하며, 늦어도 <strong>7일 이내</strong> 반영을 완료합니다</td></tr><tr><td>웹(이메일) 삭제 요청</td><td>접수일부터 <strong>30일 이내</strong> 완료를 원칙으로 하며, 본인 확인이 끝난 경우 지체 없이(<strong>7일 이내</strong>) 처리하고 결과를 회신합니다</td></tr></tbody></table></div>
+<h2>7. 문의처</h2>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>운영자</td><td>[상호/사업자명] (대표 [대표자명])</td></tr><tr><td>사업자등록번호</td><td>[사업자등록번호]</td></tr><tr><td>사업장 주소</td><td>[사업장 주소]</td></tr><tr><td>문의 이메일</td><td>[문의 이메일]</td></tr></tbody></table></div>
+<p>계정 삭제, 처리 결과, 개인정보 권리 행사에 관한 문의는 위 이메일로 보내 주세요. 자세한 개인정보 처리 내용은 <a href="./privacy-policy.html">개인정보처리방침</a>에서 확인할 수 있습니다.</p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>🐐 Good Voca, GoatVoca ! ❤️ · 고트보카(GoatVoca) · 문의 [문의 이메일]</p>
+</footer>
+</body>
+</html>

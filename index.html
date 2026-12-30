@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>고트보카(GoatVoca) 법률 및 정책 안내</title>
+<style>
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --ink: #1b1f24;
+  --sub: #5b6470;
+  --line: #e3e7ec;
+  --accent: #6c4cf1;
+  --accent-soft: #f1edff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12141a;
+    --card: #1a1d25;
+    --ink: #eceff4;
+    --sub: #a6afbd;
+    --line: #2c3240;
+    --accent: #a796ff;
+    --accent-soft: #262248;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  padding: 40px 20px;
+}
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+}
+.brand {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+}
+.desc {
+  color: var(--sub);
+  margin: 0 0 28px;
+  font-size: 15px;
+}
+.list {
+  display: grid;
+  gap: 12px;
+}
+a.item {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+a.item:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+.item-title {
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--accent);
+  margin: 0 0 4px;
+}
+.item-sub {
+  font-size: 14px;
+  color: var(--sub);
+  margin: 0;
+}
+.note {
+  margin-top: 24px;
+  font-size: 13px;
+  color: var(--sub);
+}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="brand">고트보카 (GoatVoca)</h1>
+    <p class="desc">서비스 이용에 필요한 약관과 개인정보·계정 삭제 안내입니다.</p>
+    <div class="list">
+      <a class="item" href="privacy-policy.html">
+        <div class="item-title">개인정보처리방침</div>
+        <div class="item-sub">수집 항목, 보관 기간, AI 처리 및 국외 이전 안내</div>
+      </a>
+      <a class="item" href="terms-of-service.html">
+        <div class="item-title">이용약관</div>
+        <div class="item-sub">서비스 이용 조건, 저작권, 요금제 및 환불 안내</div>
+      </a>
+      <a class="item" href="account-deletion.html">
+        <div class="item-title">계정 및 데이터 삭제 안내</div>
+        <div class="item-sub">앱 내 탈퇴 및 웹 삭제 요청 방법과 처리 기준</div>
+      </a>
+    </div>
+    <p class="note">현재 스토어 제출 전 초안 상태입니다. 사업자 정보는 정식 출시 직전에 반영됩니다.</p>
+  </main>
+</body>
+</html>

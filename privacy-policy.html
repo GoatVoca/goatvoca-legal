@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>고트보카(GoatVoca) 개인정보처리방침</title>
+<style>
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --ink: #1b1f24;
+  --sub: #5b6470;
+  --line: #e3e7ec;
+  --accent: #6c4cf1;
+  --accent-soft: #f1edff;
+  --th: #f3f5f8;
+  --code: #f1f3f6;
+  --warn-bg: #fff8e6;
+  --warn-line: #f0c36d;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12141a;
+    --card: #1a1d25;
+    --ink: #eceff4;
+    --sub: #a6afbd;
+    --line: #2c3240;
+    --accent: #a796ff;
+    --accent-soft: #262248;
+    --th: #202533;
+    --code: #232836;
+    --warn-bg: #2a2414;
+    --warn-line: #8f6f2a;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-head {
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+}
+.site-head-in {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+.brand {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  font-size: 17px;
+}
+.brand small { font-weight: 600; color: var(--sub); margin-left: 4px; }
+.site-nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px; }
+.site-nav a {
+  font-size: 13.5px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: var(--sub);
+}
+.site-nav a.on { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+main {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 22px 16px 56px;
+}
+article {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 28px 30px 34px;
+}
+h1 {
+  font-size: 26px;
+  line-height: 1.32;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+}
+h2 {
+  font-size: 20px;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  margin: 34px 0 12px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+h3 {
+  font-size: 17px;
+  margin: 24px 0 8px;
+  letter-spacing: -0.01em;
+}
+p { margin: 10px 0; }
+blockquote {
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-line);
+  border-radius: 12px;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+blockquote p { margin: 4px 0; }
+ul, ol { margin: 8px 0 12px; padding-left: 22px; }
+li { margin: 5px 0; }
+li > ul, li > ol { margin: 4px 0 6px; }
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 12px 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 520px;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+th, td {
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  padding: 9px 11px;
+  text-align: left;
+  vertical-align: top;
+}
+th:last-child, td:last-child { border-right: 0; }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--th); font-weight: 700; white-space: nowrap; }
+code {
+  background: var(--code);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: 0.92em;
+  font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+hr { border: 0; border-top: 1px solid var(--line); margin: 26px 0; }
+.site-foot {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  color: var(--sub);
+  font-size: 13px;
+}
+.site-foot a { color: var(--sub); text-decoration: underline; }
+@media (max-width: 600px) {
+  body { font-size: 15px; line-height: 1.68; }
+  .site-head-in { padding: 12px 14px; }
+  .site-nav { margin-left: 0; width: 100%; }
+  .site-nav a { padding: 5px 9px; font-size: 13px; }
+  main { padding: 14px 10px 40px; }
+  article { border-radius: 14px; padding: 20px 16px 26px; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 18px; margin-top: 28px; }
+  h3 { font-size: 16px; }
+  th { white-space: normal; }
+  blockquote { padding: 10px 12px; font-size: 14px; }
+}
+@media print {
+  body { background: #fff; }
+  .site-head, .site-foot { display: none; }
+  article { border: 0; padding: 0; }
+}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="site-head-in">
+    <a class="brand" href="./privacy-policy.html">🐐 고트보카 <small>GoatVoca</small></a>
+    <nav class="site-nav" aria-label="법률 문서">
+      <a href="./privacy-policy.html" class="on" aria-current="page">개인정보처리방침</a>
+      <a href="./terms-of-service.html">이용약관</a>
+      <a href="./account-deletion.html">계정 삭제 안내</a>
+    </nav>
+  </div>
+</header>
+<main>
+<article>
+<h1>고트보카(GoatVoca) 개인정보처리방침</h1>
+<blockquote><p><strong>문서 상태:</strong> 0단계 초안 v1.0 · 게시 전 <code>[ ]</code> 칸을 실제 사업자 정보로 채우고 <code>[시행일]</code>을 정한 뒤 게시합니다. 이 초안은 법률 자문을 대신하지 않으므로, 게시 전 필요하면 법률 검토를 받으세요. <strong>적용 대상:</strong> 고트보카(GoatVoca) 모바일 앱(App Store · Google Play) 및 웹 안내 페이지(https://[도메인])</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>운영자</td><td>[상호/사업자명] (대표 [대표자명])</td></tr><tr><td>사업자등록번호</td><td>[사업자등록번호]</td></tr><tr><td>사업장 주소</td><td>[사업장 주소]</td></tr><tr><td>문의처</td><td>[문의 이메일]</td></tr><tr><td>시행일</td><td>[시행일]</td></tr><tr><td>최초 제정일</td><td>[시행일]</td></tr></tbody></table></div>
+<p>[상호/사업자명] (이하 "회사")은 「개인정보 보호법」 등 관계 법령에 따라 이용자의 개인정보를 보호하고 이와 관련된 고충을 신속하게 처리할 수 있도록 다음과 같이 개인정보처리방침을 수립·공개합니다.</p>
+<h2>한눈에 보기</h2>
+<div class="table-wrap"><table><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>가입 연령</td><td><strong>만 14세 이상</strong> (만 14세 미만 아동은 가입·이용 불가)</td></tr><tr><td>수집하는 정보</td><td>이메일·로그인 식별자, 호칭(선택), 온보딩 선택값 2장(선택), 학습 기록, 스캔 사용량·사진 해시, 구독 상태, 최소한의 오류 진단 정보</td></tr><tr><td>수집하지 않는 정보</td><td><strong>생년월일, 성별</strong>, 위치, 주소, 전화번호, 연락처, 광고 식별자</td></tr><tr><td>교재 사진</td><td><strong>서버에 저장하지 않음</strong> — 글자 인식(OCR)은 원칙적으로 기기 안에서 처리하고, 서버에는 텍스트만 전송</td></tr><tr><td>AI 처리</td><td>Google Gemini <strong>유료 티어</strong> 사용(입력 내용을 모델 학습에 사용하지 않음)</td></tr><tr><td>광고·추적</td><td>광고 SDK 없음, 제3자 분석·추적 도구 없음</td></tr><tr><td>계정 삭제</td><td>앱 내 <code>≡ 설정 &gt; 계정 삭제</code> 또는 https://[도메인]/account-deletion.html</td></tr></tbody></table></div>
+<h2>1. 총칙</h2>
+<ol><li>이 개인정보처리방침은 회사가 제공하는 고트보카(GoatVoca) 서비스(이하 "서비스")에 적용됩니다.</li><li>회사는 <strong>만 14세 이상</strong>인 이용자를 대상으로 서비스를 제공합니다. 만 14세 미만 아동의 개인정보는 수집하지 않으며, 만 14세 미만 아동이 가입한 사실을 알게 된 경우 지체 없이 해당 계정과 정보를 삭제합니다.</li><li>회사는 서비스 제공에 꼭 필요한 최소한의 개인정보만 수집하며, <strong>생년월일과 성별은 직접 받지 않습니다</strong>(나이·성별을 묻거나 추정하지 않습니다).</li></ol>
+<h2>2. 수집하는 개인정보의 항목 및 수집 방법</h2>
+<h3>2.1 로그인한 이용자 — 필수 항목</h3>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>내용</th><th>수집 방법</th></tr></thead><tbody><tr><td>이메일 주소</td><td>계정 식별·로그인 안내·문의 응대</td><td>Apple·Google·카카오 간편 로그인 시 해당 사업자로부터 제공받음 (Apple의 '이메일 가리기'를 선택한 경우 제공된 가상 이메일을 저장)</td></tr><tr><td>로그인 식별자</td><td>Apple·Google·카카오 계정의 고유 사용자 ID, 인증 토큰·세션 정보</td><td>위와 같음</td></tr><tr><td>로그인 제공자</td><td>Apple / Google / Kakao 구분</td><td>위와 같음</td></tr></tbody></table></div>
+<p>로그인은 선택입니다. 로그인하지 않는 <strong>게스트 모드</strong>에서는 계정 정보를 수집하지 않고, 학습 데이터는 기기에만 저장됩니다(2.6 참고).</p>
+<h3>2.2 선택 항목</h3>
+<div class="table-wrap"><table><thead><tr><th>항목</th><th>내용</th><th>비고</th></tr></thead><tbody><tr><td>호칭(이름 또는 닉네임)</td><td>고티의 응원·알림 문구 일부에 사용</td><td>선택 입력 · 언제든 변경·삭제 가능</td></tr><tr><td>학습 목적/연령대</td><td>중·고등 / 수험생 / 대학생·취준생 / 직장인·성인</td><td>온보딩 선택형 카드(건너뛰기 가능)</td></tr><tr><td>고티 말투 취향</td><td>친구처럼 친근 / 짧고 깔끔 / 차분한 존댓말</td><td>온보딩 선택형 카드(건너뛰기 가능)</td></tr></tbody></table></div>
+<p>선택 항목은 입력하지 않거나 건너뛰어도 서비스를 이용할 수 있으며, 이 경우 공통 기본값으로 동작합니다.</p>
+<h3>2.3 서비스 이용 과정에서 생성·수집되는 정보</h3>
+<div class="table-wrap"><table><thead><tr><th>구분</th><th>항목</th></tr></thead><tbody><tr><td>학습 기록</td><td>단어장(덱) 정보, 단어·뜻·품사·발음기호·어근·PLUS(교재 PLUS 및 예문 속 핵심 표현), 교재 예문(영문·한글), 6가지 테스트(카드 뒤집기, 예문 영작, 발음 듣고 뜻·철자 맞추기, 문맥·어휘 고르기, 60초 스피드 복습, 예문 어순 맞추기)의 학습 상태·복습 일정(1·3·7·14·30일)·마스터(영구 졸업) 여부·모름/애매/완벽 평가 기록, 연속 학습일·콤보, 60초 스피드 복습 기록, 날짜별 기록·메모, 앱 설정값(알림 시각, 방해 금지 시간, 말투 등)</td></tr><tr><td>스캔 사용량</td><td>일·월 촬영 처리 장수, <strong>사진 해시</strong>(같은 사진 중복 처리 방지용 해시값 — 원본 사진을 복원할 수 없음), 처리 결과(성공·실패)</td></tr><tr><td>구독 정보</td><td>요금제(무료·라이트·플러스·프리미엄), 만료일, 갱신 여부, 스토어 구분(Apple·Google), 구매·복원 검증 식별 정보(RevenueCat을 통해 전달됨)</td></tr><tr><td>오류·진단 정보</td><td>오류 로그, 앱 버전, 운영체제 종류·버전, 기기 모델명</td></tr></tbody></table></div>
+<h3>2.4 수집하지 않는 항목</h3>
+<ul><li><strong>생년월일, 성별</strong></li><li>위치 정보, 주소, 전화번호, 연락처</li><li><strong>교재 사진 원본</strong> (서버에 저장하지 않음 — 2.5 참고)</li><li>광고 식별자(IDFA, Android 광고 ID) 및 제3자 광고·분석·추적 도구를 통한 정보</li><li>다른 앱의 이용 정보, 기기의 다른 사진·파일</li></ul>
+<p>회사는 광고 SDK를 사용하지 않으며, 이용자를 여러 앱·웹사이트에 걸쳐 추적하지 않습니다.</p>
+<h3>2.5 교재 사진 처리 원칙 — 원본 사진 서버 미저장</h3>
+<ol><li><strong>기기 내 처리 원칙:</strong> 교재를 촬영한 사진에서 글자를 읽는 OCR(문자 인식)은 원칙적으로 이용자 기기 안에서 처리됩니다. 서버로는 사진이 아니라 인식된 텍스트(표제어 후보, 교재에 인쇄된 예문 문장, 문맥 정보)만 전송됩니다.</li><li><strong>원본 사진 미저장:</strong> 서버는 교재 사진 원본을 저장하지 않으며, 사진은 이용자 기기에만 남습니다.</li><li><strong>제한적 예외:</strong> 표·레이아웃이 복잡해 기기 판독이 어려운 사진에 한해, 예외적으로 원본 사진을 AI 처리에 전송할 수 있습니다. 이 경우에도 처리 결과를 받은 즉시 파기하고 서버(데이터베이스·스토리지 포함)에 저장하지 않습니다.</li><li>이용자가 앱의 사진 접근 권한을 허용한 경우에만 사진을 읽으며, 권한은 기기 설정에서 언제든 철회할 수 있습니다.</li></ol>
+<h3>2.6 게스트 모드와 기기 내 저장</h3>
+<ul><li>로그인하지 않고 이용하는 경우 학습 데이터는 이용자 기기의 로컬 저장소에만 저장되며 회사 서버로 전송되지 않습니다.</li><li>앱의 <code>학습 기록 백업(JSON)</code> 기능으로 내보낸 파일은 이용자가 선택한 저장 위치에 보관되며, 회사는 이 파일에 접근하지 않습니다.</li><li>앱을 삭제하거나 앱 내 기록 초기화를 하면 기기에 저장된 데이터는 삭제됩니다.</li></ul>
+<h3>2.7 AI 처리를 위한 정보 처리</h3>
+<ol><li>회사는 교재에서 읽은 텍스트를 단어의 뜻·품사·발음기호·어근·PLUS 등으로 정리하기 위해 <strong>Google LLC의 Gemini API 유료 티어</strong>를 사용합니다. 유료 티어로 전송된 입력 내용은 Google의 모델 학습이나 제품 개선에 사용되지 않습니다. 회사는 무료 티어를 사용하지 않습니다.</li><li>AI가 만드는 것은 <strong>사전적 사실의 정리와 교재에 실제로 인쇄된 예문의 구조화</strong>뿐이며, 회사는 교재에 인쇄되지 않은 예문을 창작하지 않습니다(교재 외 예문 창작 금지, <code>no_invented_examples</code>).</li><li>AI 처리 요청에 함께 전달되는 정보는 단어·교재 예문 텍스트, 학습 언어·뜻 언어 설정 등 필요한 최소한의 내용이며, 호칭·이메일 등 계정 정보는 전달하지 않습니다.</li><li>처리 결과의 오류 가능성과 이용자의 확인·수정 방법은 이용약관 제10조에 안내합니다.</li></ol>
+<h3>2.8 공용 단어 캐시(word_cache)</h3>
+<p>같은 단어를 여러 이용자가 촬영할 때 AI 호출을 줄이기 위해, 회사는 <strong>사전적 사실</strong>(단어, 품사, 발음기호, 뜻, 어근, 유의어·반의어 등)만 익명 캐시로 저장해 다른 이용자의 같은 단어 처리에 재사용합니다. <strong>교재 원문 예문, 이용자별 학습 기록·호칭·계정 정보는 캐시에 저장하지 않으며</strong>, 다른 이용자에게 노출되지 않습니다.</p>
+<h2>3. 개인정보의 수집·이용 목적</h2>
+<div class="table-wrap"><table><thead><tr><th>목적</th><th>사용하는 정보</th></tr></thead><tbody><tr><td>회원 식별, 로그인 유지, 기기 간 자동 동기화·백업 복원</td><td>이메일, 로그인 식별자, 학습 기록</td></tr><tr><td>교재 사진 기반 단어 카드 생성, 6가지 테스트·장기 복습 등 학습 기능 제공</td><td>교재 예문 텍스트, 학습 기록, 학습 언어·말투 설정</td></tr><tr><td>요금제별 일·월 촬영 한도 적용, 구독 결제 검증·갱신 확인·복원</td><td>스캔 사용량, 구독 정보</td></tr><tr><td>같은 사진 중복 처리 방지, 자동화·부정 사용 방지</td><td>사진 해시, 스캔 사용량, 오류·진단 정보</td></tr><tr><td>고객 문의·불만 처리, 계정 삭제 요청 처리, 법령상 의무 이행</td><td>이메일, 문의 내용, 계정 정보</td></tr><tr><td>서비스 안정성 확보와 통계적 분석(개인을 식별하지 않는 형태)</td><td>오류·진단 정보, 익명화된 이용 통계</td></tr></tbody></table></div>
+<p>회사는 위 목적 외의 용도로 개인정보를 이용하지 않으며, 목적이 바뀌는 경우 필요한 동의를 받거나 이 방침을 개정해 고지합니다.</p>
+<h2>4. 개인정보의 제3자 제공</h2>
+<p>회사는 원칙적으로 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다음의 경우에만 예외적으로 제공합니다.</p>
+<ol><li>이용자가 사전에 별도로 동의한 경우</li><li>법률에 특별한 규정이 있거나 수사기관·법원 등이 법령에 정한 절차와 방법에 따라 적법하게 요구한 경우</li></ol>
+<h2>5. 개인정보 처리의 위탁 및 국외 이전</h2>
+<p>회사는 서비스 제공을 위해 아래와 같이 개인정보 처리를 위탁하고 있으며, 해당 업체의 서버가 국외에 있어 개인정보가 국외로 이전됩니다. 회사는 「개인정보 보호법」 제28조의8에 따라 아래 내용을 고지합니다.</p>
+<div class="table-wrap"><table><thead><tr><th>수탁·이전받는 자</th><th>국가(소재지)</th><th>위탁·이전 업무</th><th>이전되는 정보</th><th>이전 방법·시점</th><th>보유·이용 기간</th></tr></thead><tbody><tr><td>Supabase, Inc.</td><td>미국 (데이터 저장 리전: [Supabase 리전])</td><td>로그인 인증, 데이터베이스·파일 저장, 서버 함수 실행</td><td>이메일, 로그인 식별자, 프로필(호칭·선택 카드), 학습 기록, 스캔 사용량, 구독 정보</td><td>서비스 이용 시점에 암호화된 네트워크(HTTPS/TLS)로 전송</td><td>위탁 계약 종료 또는 회원 탈퇴·삭제 요청 시까지</td></tr><tr><td>RevenueCat, Inc.</td><td>미국</td><td>구독 상태 관리, 영수증 검증, 구독 복원</td><td>앱 사용자 식별자(가명 처리된 ID), 스토어 영수증 정보, 구독 상태</td><td>앱 실행 및 구매·복원 시점에 HTTPS로 전송</td><td>구독 관리 목적 달성 시까지</td></tr><tr><td>Google LLC</td><td>미국</td><td>AI 모델(Gemini API 유료 티어)을 통한 단어·뜻·어근·PLUS 구조화, 판독이 어려운 사진의 서버 OCR(예외적), 고급 발음(클라우드 음성) 합성(해당 요금제 이용자에 한함)</td><td>기기 내 OCR로 뽑은 텍스트(단어·교재 예문), 판독이 어려운 사진 원본(예외, 처리 직후 파기), 고급 발음 합성용 단어·예문 텍스트</td><td>서버 함수가 API를 호출하는 시점에 HTTPS로 전송</td><td>응답 생성 후 즉시(입력·원본 사진은 회사 서버에 별도 저장하지 않음)</td></tr><tr><td>Apple Inc. / Google LLC</td><td>미국 등 각 사업자 소재지</td><td>앱 결제 처리, 영수증 발급, 구독 관리</td><td>결제·구독에 필요한 거래 정보(각 스토어 사업자가 직접 처리)</td><td>앱 내 구매 또는 구독 시점</td><td>각 스토어 사업자의 정책에 따름</td></tr></tbody></table></div>
+<ul><li><strong>이전 근거:</strong> 「개인정보 보호법」 제28조의8 제1항 제3호(이용자와의 서비스 제공을 위한 계약의 이행을 위해 필요한 경우) 및 같은 조에 따른 고지</li><li><strong>국외 이전 거부 권리:</strong> 이용자는 국외 이전을 거부할 수 있습니다. 거부하는 경우 로그인 기반 기능(자동 동기화·구독·AI 카드 생성 등)의 이용이 제한될 수 있으며, 기기에 이미 저장된 단어의 학습 기능은 계속 이용할 수 있습니다.</li><li>회사는 위탁 계약에서 개인정보 보호 의무를 명시하고, 수탁자가 이를 준수하는지 관리·감독합니다. 위탁 업무 내용이나 수탁자가 변경되면 이 방침을 통해 지체 없이 공개합니다.</li></ul>
+<h2>6. 개인정보의 보유 및 이용 기간</h2>
+<ol><li><strong>회원 정보·학습 기록:</strong> 회원 탈퇴(계정 삭제) 시까지 보유하며, 탈퇴를 요청하면 지체 없이 파기합니다(본인 확인이 끝난 날부터 7일 이내 처리 완료를 원칙으로 합니다).</li><li><strong>교재 사진 원본:</strong> 서버에 저장하지 않습니다(처리 직후 파기).</li><li><strong>AI 처리 요청 텍스트:</strong> 응답 생성 후 보관하지 않습니다. 오류 진단을 위한 최소한의 로그만 남기며, 남기는 경우에도 계정 정보와 분리합니다.</li><li><strong>계약·결제 관련 기록:</strong> 「전자상거래 등에서의 소비자보호에 관한 법률 시행령」 제6조에 따라 아래 기록을 해당 기간 동안 보존합니다.<ul><li>계약 또는 청약철회 등에 관한 기록: 5년</li><li>대금 결제 및 재화 등의 공급에 관한 기록: 5년</li><li>소비자 불만 또는 분쟁 처리에 관한 기록: 3년</li><li>표시·광고에 관한 기록: 6개월</li></ul></li><li><strong>접속 기록:</strong> 서버 접속 기록을 수집하는 경우 「통신비밀보호법」에 따라 3개월 동안 보관합니다.</li><li><strong>파기 방법:</strong> 전자적 파일 형태인 개인정보는 복구할 수 없는 방법으로 삭제합니다. 데이터베이스에서 즉시 삭제한 뒤, 백업본에 남은 사본은 백업 보유 주기에 따라 <strong>최대 30일 이내</strong> 순차적으로 삭제합니다.</li></ol>
+<h2>7. 이용자 및 법정대리인의 권리·행사 방법</h2>
+<ol><li>이용자는 언제든지 자신의 개인정보에 대한 <strong>열람, 정정, 삭제, 처리 정지</strong> 및 <strong>동의 철회</strong>를 요구할 수 있습니다.</li><li>행사 방법: 앱 <code>≡ 설정 &gt; 계정</code>에서 호칭·선택 항목을 직접 변경·삭제할 수 있고, 그 밖의 요청은 <code>[문의 이메일]</code>로 접수할 수 있습니다. 회사는 본인 확인 후 지체 없이 조치합니다.</li><li><strong>계정 삭제:</strong> 앱 내 <code>≡ 설정 &gt; 계정 &gt; 계정 삭제</code>, 또는 https://[도메인]/account-deletion.html 에 안내된 방법으로 요청할 수 있습니다. 삭제 범위·처리 기한은 계정 및 데이터 삭제 안내 페이지에 게시합니다.</li><li>이용자의 법정대리인이나 위임을 받은 자는 위임장 등 위임 사실을 증명하는 서류를 제출해 대리로 권리를 행사할 수 있습니다.</li><li>만 14세 미만 아동의 법정대리인은 아동의 개인정보 열람·정정·삭제·처리 정지를 요구할 수 있습니다. 회사는 만 14세 미만의 가입을 받지 않으며, 아동의 개인정보가 수집된 사실을 알게 되면 즉시 파기합니다.</li></ol>
+<h2>8. 개인정보의 안전성 확보 조치</h2>
+<div class="table-wrap"><table><thead><tr><th>구분</th><th>조치 내용</th></tr></thead><tbody><tr><td>관리적 조치</td><td>개인정보 보호 내부 관리 계획 수립, 취급 직원 최소화 및 정기 교육, 접근 권한의 부여·변경·회수 절차</td></tr><tr><td>기술적 조치</td><td>전송 구간 암호화(HTTPS/TLS), 데이터베이스 행 수준 보안(RLS)으로 본인 데이터만 접근 허용, 서버 관리용 키는 서버 함수에만 보관, 접속·오류 기록의 별도 관리</td></tr><tr><td>물리적 조치</td><td>개인정보가 저장된 클라우드 데이터센터의 물리적 보안 정책에 따름</td></tr></tbody></table></div>
+<h2>9. 자동으로 수집되는 정보 및 거부 방법</h2>
+<p>회사는 쿠키를 활용한 광고·행동 분석을 하지 않습니다. 앱은 오류 진단을 위한 최소한의 정보(오류 로그, 앱 버전, 운영체제 종류·버전, 기기 모델명)만 수집합니다. 앱 내 저장값(기기 로컬 데이터)은 앱 삭제 또는 앱 내 기록 초기화, 기기 설정의 저장공간 정리로 삭제할 수 있습니다.</p>
+<h2>10. 알림</h2>
+<p>학습 리마인드·응원 알림은 이용자 기기에서 예약되는 <strong>로컬 알림</strong>으로 제공되며, 회사 서버가 알림을 전송하지 않습니다. 알림 권한은 여러분의 기기 설정에서 언제든 끌 수 있고, 알림 시각·방해 금지 시간은 앱 설정에서 바꿀 수 있습니다.</p>
+<h2>11. 개인정보 보호책임자 및 문의</h2>
+<div class="table-wrap"><table><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>개인정보 보호책임자</td><td>[개인정보 보호책임자]</td></tr><tr><td>담당 부서·연락처</td><td>[문의 이메일]</td></tr></tbody></table></div>
+<p>이용자는 회사의 서비스 이용 중 발생한 모든 개인정보 보호 관련 문의, 불만 처리, 피해 구제 요청을 위 연락처로 할 수 있으며, 회사는 지체 없이 답변·처리합니다.</p>
+<p>그 밖에 개인정보 침해에 대한 신고·상담이 필요한 경우 아래 기관에 문의할 수 있습니다.</p>
+<ul><li>개인정보침해신고센터: 국번 없이 118 (privacy.kisa.or.kr)</li><li>개인정보분쟁조정위원회: 1833-6972 (kopico.go.kr)</li><li>대검찰청 사이버수사과: 1301 (spo.go.kr)</li><li>경찰청 사이버수사국: 국번 없이 182 (cyberbureau.police.go.kr)</li></ul>
+<h2>12. 개인정보처리방침의 변경</h2>
+<p>이 방침의 내용이 추가·삭제·수정되는 경우, 회사는 변경 사항의 시행 <strong>7일 전</strong>부터 앱 내 공지 또는 웹 페이지(https://[도메인])에 게시합니다. 이용자에게 불리한 변경은 <strong>30일 전</strong>에 고지합니다. 변경 전 내용과 변경 후 내용을 함께 안내하며, 중요한 변경의 경우 앱 내에서 다시 확인받을 수 있습니다.</p>
+<h2>13. 시행일</h2>
+<p>이 개인정보처리방침은 <strong>[시행일]</strong>부터 적용됩니다. (최초 제정: [시행일])</p>
+</article>
+</main>
+<footer class="site-foot">
+  <p>🐐 Good Voca, GoatVoca ! ❤️ · 고트보카(GoatVoca) · 문의 [문의 이메일]</p>
+</footer>
+</body>
+</html>
